@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "spreadsheet-analyser"
-version = "0.1.0"
+version = "0.2.0"
 description = "Formula-logic analysis for spreadsheets (.xlsx, .xlsm) — the lens-family member that reads the workbook's reasoning, not its data"
 readme = "README.md"
 requires-python = ">=3.11"
